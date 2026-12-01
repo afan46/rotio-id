@@ -10,12 +10,30 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <img src="<?= base_url('assets/img/rotio3.png') ?>" class="d-block w-100" alt="Roti'O Coffee" />
+         <div class="hero-caption">
+           <span class="hero-tag">Fresh from the oven</span>
+           <h2>Tasty Until The Last Bite</h2>
+           <p>Roti lembut dengan isian krim melimpah, dipanggang segar setiap hari.</p>
+           <a href="<?= base_url('menu') ?>" class="btn btn-primary hero-btn">Lihat Menu</a>
+         </div>
       </div>
       <div class="carousel-item">
         <img src="<?= base_url('assets/img/pastry1.jpg') ?>" class="d-block w-100" alt="Pastry" />
+        <div class="hero-caption">
+          <span class="hero-tag">Delicious Pastries</span>
+          <h2>Pastry</h2>
+          <p>Pastry lezat yang membuat Anda merasa puas hingga tetap.</p>
+          <a href="<?= base_url('menu') ?>" class="btn btn-primary hero-btn">Lihat Menu</a>
+        </div>
       </div>
       <div class="carousel-item">
         <img src="<?= base_url('assets/img/minuman2.jpg') ?>" class="d-block w-100" alt="Minuman" />
+        <div class="hero-caption">
+          <span class="hero-tag">Refreshing Beverages</span>
+          <h2>Good to the Last Drop</h2>
+          <p>Minuman lezat yang membuat Anda merasa puas hingga tetap.</p>
+          <a href="<?= base_url('menu') ?>" class="btn btn-primary hero-btn">Lihat Menu</a>
+        </div>
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">

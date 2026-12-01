@@ -17,7 +17,8 @@
         </div>
         <div class="col-lg-2 col-md-6 col-6">
           <h6 class="text-white">Navigation</h6>
-          <a href="about.html"> Tentang Kami</a>
+          <a href="home.php">Home</a>
+          <a href="about.html">Tentang Kami</a>
           <a href="menu.html">Menu</a>
           <a href="news.html">Berita</a>
           <a href="store.html">Lokasi Toko</a>
