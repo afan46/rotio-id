@@ -16,7 +16,7 @@
   --n-bg-alt: #EEF2FF;
   --n-border: #E4E7EC;
   --n-white: #FFFFFF;
-  --d-coffe: #472d19;
+  --d-coffe: #1D110B;
 
   /* Gradients */
   --n-gradient-primary: linear-gradient(135deg, #F2A900 0%, #CC6F00 100%);
@@ -62,7 +62,7 @@ html { scroll-behavior: smooth; }
 
 body {
   font-family: var(--n-font-body);
-  color: var(--n-slate);
+  color: var(--d-coffe);
   background-color: var(--n-white);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -71,7 +71,7 @@ body {
 h1, h2, h3, h4, h5, h6,
 .font-display {
   font-family: var(--n-font-display);
-  color: var(--n-navy);
+  color: var(--d-coffe);
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -83,7 +83,7 @@ p { line-height: 1.7; }
 a { text-decoration: none; }
 
 .text-primary-custom { color: var(--n-primary) !important; }
-.text-slate { color: var(--n-slate) !important; }
+.text-slate { color: var(--d-coffe) !important; }
 .text-navy { color: var(--n-navy) !important; }
 .bg-soft { background-color: var(--n-bg) !important; }
 .bg-soft-alt { background: var(--n-gradient-soft) !important; }
@@ -129,7 +129,7 @@ a { text-decoration: none; }
 .section-title { margin-bottom: var(--n-space-sm); }
 .section-subtitle {
   font-size: 1.05rem;
-  color: var(--n-slate);
+  color: var(--d-coffe);
   max-width: 620px;
 }
 .section-header { margin-bottom: var(--n-space-xl); }
@@ -469,7 +469,7 @@ a { text-decoration: none; }
   font-family: var(--n-font-display);
   font-size: 2.25rem;
   font-weight: 800;
-  color: var(--n-navy);
+  color: var(--d-coffe);
 }
 
 .stat-item .stat-label {
@@ -703,6 +703,27 @@ a { text-decoration: none; }
   overflow: hidden;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Transisi untuk semua kartu */
+.instagram-post {
+  transition: transform 0.3s ease, filter 0.3s ease, opacity 0.3s ease,
+              border-color 0.3s ease;
+  border: 1px solid transparent;
+}
+
+/* Saat ada kartu yang di-hover, semua kartu lain jadi buram */
+.ig-grid:has(.instagram-post:hover) .instagram-post:not(:hover) {
+  filter: blur(4px);
+  opacity: 0.5;
+  transform: scale(0.97);
+}
+
+/* Kartu yang ditunjuk tetap jelas dan menonjol */
+.instagram-post:hover {
+  border: 1px solid rgb(255, 170, 0);
+  transform: scale(1.05);
+  z-index: 2;
 }
 
 .instagram-post iframe {
@@ -1083,7 +1104,7 @@ a {
   min-height: 320px;
 }
 
-.map-frame iframe { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; }
+.map-frame iframe { width: 100%; height: 100%; min-height: 320px; border: 0; }
 
 /* Service detail icon list */
 .feature-grid-item {
@@ -1093,4 +1114,21 @@ a {
   background: var(--n-bg);
   border-radius: var(--n-radius-md);
   height: 100%;
+}
+
+/* Footer contact information */
+.footer-contact {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.footer-contact-icon {
+  color: #F2A900;
+  margin-top: 0.2rem;
+  font-size: 0.95rem;
+}
+
+.footer-nexora .footer-contact a {
+  display: inline;
+  margin: 0;
 }

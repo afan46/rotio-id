@@ -1,4 +1,4 @@
-    <!-- FOOTER -->
+<!-- FOOTER -->
     <footer class="footer-nexora">
     <div class="container">
       <div class="row gy-4">
@@ -16,7 +16,7 @@
           </div>
         </div>
         <div class="col-lg-2 col-md-6 col-6">
-          <h6 class="text-white">Company</h6>
+          <h6 class="text-white">Navigation</h6>
           <a href="about.html"> Tentang Kami</a>
           <a href="menu.html">Menu</a>
           <a href="news.html">Berita</a>
@@ -24,15 +24,26 @@
           <a href="career.html">Karier</a>
           <a href="contact.html">Hubungi Kami </a>
         </div>
-        <div class="col-lg-2 col-md-6 col-6">
-          <h6 class="text-white">Services</h6>
-          <a href="service-details.html">Product Strategy</a>
-          <a href="service-details.html">UI/UX Design</a>
-          <a href="service-details.html">Web Development</a>
-          <a href="service-details.html">Cloud &amp; DevOps</a>
-          <a href="service-details.html">Growth Marketing</a> 
+
+        <!-- Contact Info -->
+        <div class="col-lg-3 col-md-6">
+          <h6>Hubungi Kami</h6>
+          <ul class="footer-contact list-unstyled text-white-50 mb-0">
+            <li class="d-flex align-items-start gap-2 mb-3">
+              <i class="bi bi-geo-alt-fill footer-contact-icon flex-shrink-0"></i>
+              <span>Jln. Daan Mogot 58, Kalideres, Cengkareng, Jakarta Barat</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-telephone-fill footer-contact-icon flex-shrink-0"></i>
+              <span>(021) 5436-7890 / Customer Care</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="bi bi-envelope-fill footer-contact-icon flex-shrink-0"></i>
+              <span>customercare@rotio.id</span>
+            </li>
+          </ul>
         </div>
-        <div class="col-lg-4 col-md-6">
+        <div class="col-lg-3 col-md-6">
           <h6>Ada Keluhan? Ceritakan ke kami</h6>
           <p class="text-white-50 mb-3">Setiap masukan membantu kami jadi lebih baik. Tim kami akan membalas secepatnya ya</p>
           <form class="d-flex gap-2 needs-validation" novalidate>

@@ -9,13 +9,13 @@
   <div id="carouselExampleControls" class="carousel slide hero-carousel" data-bs-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img src="<?= base_url('assets/img/rotio.jpg') ?>" class="d-block w-100" alt="Roti'O Coffee" />
+        <img src="<?= base_url('assets/img/rotio3.png') ?>" class="d-block w-100" alt="Roti'O Coffee" />
       </div>
       <div class="carousel-item">
-        <img src="<?= base_url('assets/img/pastry.jpg') ?>" class="d-block w-100" alt="Pastry" />
+        <img src="<?= base_url('assets/img/pastry1.jpg') ?>" class="d-block w-100" alt="Pastry" />
       </div>
       <div class="carousel-item">
-        <img src="<?= base_url('assets/img/minuman.jpg') ?>" class="d-block w-100" alt="Minuman" />
+        <img src="<?= base_url('assets/img/minuman2.jpg') ?>" class="d-block w-100" alt="Minuman" />
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
@@ -198,12 +198,36 @@
         <h2 class="section-title">Dapatkan informasi terkini dan ikuti perjalanan kehangatan kami di <span style="color: #e67e22;">@rotio.indonesia</span></h2>
       </div>
     </div>
-    <div class="instagram-grid">
-      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DfLZPxUkoa3/"></div>
-      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/Dcxsb_nSu4s/"></div>
-      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DgHTlmQyGsE/"></div>
+
+    <!-- Instagram Posts -->
+ <div class="container-fluid">
+  <div class="row row-cols-2 row-cols-md-4 g-3">
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DfLZPxUkoa3"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/Dcxsb_nSu4s"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DgHTlmQyGsE"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DfrH0LJyiwt"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DfrHU_2yN5g"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/Dfyf0YZSURy"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/Dfn4HzHy4Nf"></div>
+    </div>
+    <div class="col">
+      <div class="instagram-post" data-ig-url="https://www.instagram.com/p/DetRsPtSvYN"></div>
     </div>
   </div>
+</div>
 </section>
 
 <!-- CTA -->
