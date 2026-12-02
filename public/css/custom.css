@@ -71,7 +71,7 @@ body {
 h1, h2, h3, h4, h5, h6,
 .font-display {
   font-family: var(--n-font-display);
-  color: var(--n-navy);
+  color: var(--d-coffe);
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -547,7 +547,7 @@ a { text-decoration: none; }
   font-family: var(--n-font-display);
   font-size: 2.25rem;
   font-weight: 800;
-  color: var(--n-navy);
+  color: var(--d-coffe);
 }
 
 .stat-item .stat-label {
@@ -781,6 +781,17 @@ a { text-decoration: none; }
   overflow: hidden;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.instagram-post:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+.instagram-post:active {
+  transform: scale(0.97);
 }
 
 .instagram-post iframe {
@@ -792,6 +803,7 @@ a { text-decoration: none; }
   height: calc(100% + 140px);
   border: 0;
 }
+
 
 /* From Uiverse.io by SteveBloX */ 
 .card {
