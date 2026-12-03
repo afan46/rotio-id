@@ -16,7 +16,7 @@
   --n-bg-alt: #EEF2FF;
   --n-border: #E4E7EC;
   --n-white: #FFFFFF;
-  --d-coffe: #472d19;
+  --d-coffe: #25160b;
 
   /* Gradients */
   --n-gradient-primary: linear-gradient(135deg, #F2A900 0%, #CC6F00 100%);
@@ -541,6 +541,7 @@ a { text-decoration: none; }
 .stats-strip {
   border-top: 1px solid var(--n-border);
   border-bottom: 1px solid var(--n-border);
+  padding: 2rem 0;
 }
 
 .stat-item .stat-number {
@@ -548,6 +549,7 @@ a { text-decoration: none; }
   font-size: 2.25rem;
   font-weight: 800;
   color: var(--d-coffe);
+  font-variant-numeric: tabular-nums;
 }
 
 .stat-item .stat-label {
@@ -937,6 +939,133 @@ a {
 
 .cta-section h2, .cta-section p { color: #fff; position: relative; z-index: 1; }
 .cta-section p { color: rgba(255,255,255,0.7); }
+
+/* ===== Temukan Outlet Kami ===== */
+.section-head { max-width: 640px; margin: 0 auto 2rem; }
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d97706;
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: var(--n-font-display);
+  font-weight: 800;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  color: var(--d-coffe);
+}
+
+.section-sub { color: var(--n-slate); }
+
+/* Filter */
+.store-filter {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.store-search { position: relative; flex: 1; }
+.store-search i {
+  position: absolute; left: 14px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--n-slate);
+}
+.store-search .form-control { padding-left: 2.5rem; }
+.store-filter .form-control,
+.store-filter .form-select {
+  height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--n-border);
+}
+.store-filter .form-select { max-width: 200px; }
+
+/* Daftar outlet */
+.store-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.store-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  background: #fff;
+  border: 1px solid var(--n-border);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.store-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .06);
+}
+.store-card.active {
+  border-color: #d97706;
+  box-shadow: 0 8px 24px rgba(217, 119, 6, .15);
+}
+
+.store-pin {
+  flex: 0 0 40px; height: 40px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: #fff4de;
+  color: #d97706;
+}
+.store-info { flex: 1; }
+.store-info h3 {
+  font-size: 1rem; font-weight: 700;
+  margin: 0 0 .15rem;
+  color: var(--d-coffe);
+}
+.store-info p { margin: 0 0 .35rem; font-size: .9rem; color: var(--n-slate); }
+.store-meta { font-size: .8rem; color: var(--n-slate); }
+
+.store-city {
+  font-size: .72rem; font-weight: 600;
+  padding: .25rem .6rem;
+  border-radius: 999px;
+  background: #f3f4f8;
+  color: var(--n-slate);
+  white-space: nowrap;
+}
+
+.store-empty { text-align: center; color: var(--n-slate); padding: 1.5rem 0; }
+
+.btn-store-all {
+  display: inline-flex; align-items: center; gap: .5rem;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #d97706;
+  text-decoration: none;
+}
+.btn-store-all:hover { gap: .75rem; }
+
+/* Peta */
+.store-map {
+  height: 100%;
+  min-height: 420px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--n-border);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .08);
+}
+.store-map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; }
+
+@media (max-width: 575.98px) {
+  .store-filter { flex-direction: column; }
+  .store-filter .form-select { max-width: 100%; }
+  .store-map, .store-map iframe { min-height: 300px; }
+}
 
 /* =====================================================
    FOOTER

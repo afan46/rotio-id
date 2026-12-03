@@ -124,4 +124,80 @@ document.addEventListener('DOMContentLoaded', function () {
     post.appendChild(iframe);
   });
 
+// ---------- Animated number counters  STATS STRIP ----------
+  const counters = document.querySelectorAll('.stat-number');
+  const duration = 2000; // durasi animasi dalam ms
+
+  const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target, 10);
+    const suffix = el.dataset.suffix || '';
+    const start = performance.now();
+
+    function tick(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const value = Math.floor(easeOutCubic(progress) * target);
+      el.textContent = value.toLocaleString('id-ID') + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(tick);
+      } else {
+        el.textContent = target.toLocaleString('id-ID') + suffix;
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const counterObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounter(entry.target);
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+
+  counters.forEach(c => counterObserver.observe(c));
+
+  /* ---------- Temukan Outlet Kami ---------- */
+const storeCards = document.querySelectorAll('.store-card');
+const storeSearch = document.getElementById('storeSearch');
+const storeCity = document.getElementById('storeCity');
+const storeMap = document.getElementById('storeMap');
+const storeEmpty = document.getElementById('storeEmpty');
+
+if (storeCards.length) {
+  const filterStores = () => {
+    const keyword = (storeSearch?.value || '').toLowerCase().trim();
+    const city = storeCity?.value || '';
+    let visible = 0;
+
+    storeCards.forEach(card => {
+      const matchText = card.textContent.toLowerCase().includes(keyword);
+      const matchCity = !city || card.dataset.city === city;
+      const show = matchText && matchCity;
+      card.classList.toggle('d-none', !show);
+      if (show) visible++;
+    });
+
+    storeEmpty?.classList.toggle('d-none', visible > 0);
+  };
+
+  storeSearch?.addEventListener('input', filterStores);
+  storeCity?.addEventListener('change', filterStores);
+
+  storeCards.forEach(card => {
+    card.addEventListener('click', () => {
+      storeCards.forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+      if (storeMap) {
+        const q = encodeURIComponent(card.dataset.query);
+        storeMap.src = `https://www.google.com/maps?q=${q}&output=embed`;
+      }
+    });
+  });
+}
+
 });
+

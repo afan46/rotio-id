@@ -85,33 +85,33 @@
           </li>
         </ul>
       </div>
-    </div>
+    </div>                   
   </div>
 </section>
 
 <!-- STATS STRIP -->
-<!-- TODO: angka dan label masih bawaan template, ganti dengan data Roti'O -->
-<section class="stats-strip py-5 bg-white">
-  <div class="container">
-    <div class="row text-center g-4">
-      <div class="col-6 col-md-3 stat-item reveal">
-        <div class="stat-number">900+</div>
-        <div class="stat-label">Outlet di Seluruh Indonesia</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item reveal">
-        <div class="stat-number">14 years</div>
-        <div class="stat-label">Menemani Pelanggan</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item reveal">
-        <div class="stat-number">100%</div>
-        <div class="stat-label">Halal & Freshly Baked</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item reveal">
-        <div class="stat-number">100+</div>
-        <div class="stat-label">Kota & Kabupaten Terjangkau</div>
+<!-- TODO: angka dan label masih bawaan template -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-6 col-md-3 stat-item">
+          <div class="stat-number" data-target="900" data-suffix="+">0</div>
+          <div class="stat-label">Outlet di Seluruh Indonesia</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item">
+          <div class="stat-number" data-target="14" data-suffix=" years">0</div>
+          <div class="stat-label">Menemani Pelanggan</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item">
+          <div class="stat-number" data-target="100" data-suffix="%">0</div>
+          <div class="stat-label">Halal & Freshly Baked</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item">
+          <div class="stat-number" data-target="100" data-suffix="+">0</div>
+          <div class="stat-label">Kota & Kabupaten Terjangkau</div>
+        </div>
       </div>
     </div>
-  </div>
 </section>
 
 <!-- MENU OVERVIEW -->
@@ -249,20 +249,89 @@
 </section>
 
 <!-- CTA -->
-<!-- TODO: teks CTA masih bawaan template -->
-<section class="section">
+<!-- Temukan outlet Kami-->
+<section class="store-section py-5" id="store">
   <div class="container">
-    <div class="cta-section reveal">
-      <div class="row align-items-center">
-        <div class="col-lg-8">
-          <h2 class="mb-2">Ready to build something great?</h2>
-          <p class="mb-0 fs-5">Book a free 30-minute strategy call — no pressure, no sales script.</p>
+
+    <!-- Header section -->
+    <div class="section-head text-center reveal">
+      <span class="section-eyebrow">Find Our Store</span>
+      <h2 class="section-title">Lokasi Outlet Roti’O</h2>
+      <p class="section-sub">Temukan outlet Roti’O terdekat dan nikmati roti yang baru keluar dari oven.</p>
+    </div>
+
+    <!-- Filter -->
+    <div class="store-filter reveal">
+      <div class="store-search">
+        <i class="bi bi-search"></i>
+        <input type="text" id="storeSearch" class="form-control" placeholder="Cari nama outlet atau alamat...">
+      </div>
+      <select id="storeCity" class="form-select">
+        <option value="">Semua Kota</option>
+        <option value="Jakarta">Jakarta</option>
+        <option value="Bandung">Bandung</option>
+        <option value="Surabaya">Surabaya</option>
+        <option value="Medan">Medan</option>
+      </select>
+    </div>
+
+    <div class="row g-4 mt-1">
+      <!-- Daftar outlet -->
+      <div class="col-lg-5 reveal">
+        <div class="store-list" id="storeList">
+          <article class="store-card active" data-city="Jakarta"
+                   data-query="Roti'O Grand Indonesia, Jakarta">
+            <div class="store-pin"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="store-info">
+              <h3>Roti’O Grand Indonesia</h3>
+              <p>Jl. M.H. Thamrin No.1, Jakarta Pusat</p>
+              <span class="store-meta"><i class="bi bi-clock"></i> 10.00 – 22.00</span>
+            </div>
+            <span class="store-city">Jakarta</span>
+          </article>
+
+          <article class="store-card" data-city="Bandung"
+                   data-query="Roti'O Paris Van Java, Bandung">
+            <div class="store-pin"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="store-info">
+              <h3>Roti’O Paris Van Java</h3>
+              <p>Jl. Sukajadi No.137-139, Bandung</p>
+              <span class="store-meta"><i class="bi bi-clock"></i> 10.00 – 21.00</span>
+            </div>
+            <span class="store-city">Bandung</span>
+          </article>
+
+          <article class="store-card" data-city="Surabaya"
+                   data-query="Roti'O Tunjungan Plaza, Surabaya">
+            <div class="store-pin"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="store-info">
+              <h3>Roti’O Tunjungan Plaza</h3>
+              <p>Jl. Basuki Rahmat No.8-12, Surabaya</p>
+              <span class="store-meta"><i class="bi bi-clock"></i> 10.00 – 22.00</span>
+            </div>
+            <span class="store-city">Surabaya</span>
+          </article>
+
+          <p class="store-empty d-none" id="storeEmpty">Outlet tidak ditemukan.</p>
         </div>
-        <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-          <a href="<?= base_url('kontak') ?>" class="btn btn-primary btn-lg-custom">Book a Call <i class="bi bi-arrow-right ms-1"></i></a>
+
+        <a href="<?= base_url('toko') ?>" class="btn-store-all">
+          Lihat semua outlet <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Peta -->
+      <div class="col-lg-7 reveal">
+        <div class="store-map">
+          <iframe id="storeMap"
+                  src="https://www.google.com/maps?q=Roti'O%20Grand%20Indonesia%20Jakarta&output=embed"
+                  loading="lazy" allowfullscreen
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Peta lokasi outlet Roti’O"></iframe>
         </div>
       </div>
     </div>
+
   </div>
 </section>
 
