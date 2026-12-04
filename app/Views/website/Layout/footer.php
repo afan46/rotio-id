@@ -48,7 +48,7 @@
           <h6>Ada Keluhan? Ceritakan ke kami</h6>
           <p class="text-white-50 mb-3">Setiap masukan membantu kami jadi lebih baik. Tim kami akan membalas secepatnya ya</p>
           <form class="d-flex gap-2 needs-validation" novalidate>
-            <input type="email" class="form-control" placeholder="Kirim masukan" required style="color:#000000;">
+            <input type="email" class="form-advice" placeholder="Kirim masukan" required style="color:#000000;">
             <button class="btn btn-primary flex-shrink-0" type="submit"><i class="bi bi-send"></i></button>
           </form>
         </div>
