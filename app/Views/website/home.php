@@ -266,15 +266,18 @@
         <i class="bi bi-search"></i>
         <input type="text" id="storeSearch" class="form-control" placeholder="Cari nama outlet atau alamat...">
       </div>
-      <select id="storeCity" class="form-select">
-        <option value="">Semua Kota</option>
-        <option value="Jakarta">Jakarta</option>
-        <option value="Bandung">Bandung</option>
-        <option value="Surabaya">Surabaya</option>
-        <option value="Medan">Medan</option>
-      </select>
+      <div class="dropdown">
+        <button type="button" id="storeCityBtn" class="form-select text-start" data-bs-toggle="dropdown">Semua Kota</button>
+        <ul class="dropdown-menu w-100">
+          <li><button type="button" class="dropdown-item active" data-value="">Semua Kota</button></li>
+          <li><button type="button" class="dropdown-item" data-value="Jakarta">Jakarta</button></li>
+          <li><button type="button" class="dropdown-item" data-value="Bandung">Bandung</button></li>
+          <li><button type="button" class="dropdown-item" data-value="Surabaya">Surabaya</button></li>
+          <li><button type="button" class="dropdown-item" data-value="Medan">Medan</button></li>
+        </ul>
+      <input type="hidden" id="storeCity" value="">
     </div>
-
+    </div>
     <div class="row g-4 mt-1">
       <!-- Daftar outlet -->
       <div class="col-lg-5 reveal">

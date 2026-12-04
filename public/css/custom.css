@@ -17,6 +17,7 @@
   --n-border: #E4E7EC;
   --n-white: #FFFFFF;
   --d-coffe: #25160b;
+  --d-orange: #d97706;
 
   /* Gradients */
   --n-gradient-primary: linear-gradient(135deg, #F2A900 0%, #CC6F00 100%);
@@ -611,14 +612,14 @@ a { text-decoration: none; }
   font-family: var(--n-font-display);
   font-weight: 700;
   font-size: 0.9rem;
-  color: var(--n-primary);
+  color: #d97706;
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
   transition: gap 0.2s ease;
 }
 
-.card-link-arrow:hover { gap: 0.7rem; color: var(--n-primary-dark); }
+.card-link-arrow:hover { gap: 0.7rem; color: var(--d-coffe); }
 
 /* Pricing card */
 .pricing-card {
@@ -886,25 +887,48 @@ a {
 
 .logo-cloud-item:hover { opacity: 1; color: var(--n-navy); }
 
+
+
+
 /* =====================================================
-   FORMS
+   FORMS LOCATION
    ===================================================== */
-.form-control,
-.form-select {
-  border: 1.5px solid var(--n-border);
-  border-radius: var(--n-radius-sm);
-  padding: 0.85rem 1.1rem;
-  font-size: 0.95rem;
-  background-color: var(--n-bg);
-  transition: all 0.2s ease;
+
+  .form-control:focus,
+  .form-select:focus {
+    border-color: var(--n-primary);
+    box-shadow: 0 0 0.7rem 2px #e89d47;
+    background-color: #fff;
+  }
+
+.form-select.show { 
+  border-color: var(--n-primary); 
+  box-shadow: 0 0 0.7rem 2px #e89d47; 
+  background-color: #fff;
+ }
+ 
+.dropdown-menu { padding: 0.4rem; 
+  border: 1.5px solid var(--n-border); 
+  border-radius: var(--n-radius-sm); 
+  box-shadow: 0 12px 32px rgba(20,24,35,.14); 
+}
+.dropdown-item { padding: 0.6rem 0.8rem; 
+  border-radius: calc(var(--n-radius-sm) - 4px); 
+}
+/* Naikkan area filter di atas peta */
+.dropdown { position: relative; z-index: 1060; }
+
+/* Warna item aktif, spesifisitas lebih tinggi supaya menimpa biru Bootstrap */
+.dropdown .dropdown-menu {
+  --bs-dropdown-link-active-bg: var(--n-primary);
+  --bs-dropdown-link-active-color: #fff;
+  --bs-dropdown-link-hover-bg: color-mix(in srgb, var(--n-primary) 14%, transparent);
+  min-width: 220px;
 }
 
-.form-control:focus,
-.form-select:focus {
-  border-color: var(--n-primary);
-  box-shadow: 0 0 0 4px rgba(21, 94, 239, 0.1);
-  background-color: #fff;
-}
+.dropdown-item:hover, .dropdown-item:focus { background: color-mix(in srgb, var(--n-primary) 14%, transparent); 
+  color: inherit; }
+.dropdown-item.active { background: var(--n-primary); color: #fff; }
 
 .form-label {
   font-family: var(--n-font-display);
@@ -916,6 +940,16 @@ a {
 
 .form-control.is-invalid, .form-select.is-invalid { border-color: #DC3545; }
 .form-control.is-valid, .form-select.is-valid { border-color: var(--n-success); }
+
+/* Naikkan induk langsung dropdown di atas peta */
+:has(> .dropdown) { position: relative; z-index: 1060; }
+
+.dropdown .dropdown-menu .dropdown-item.active,
+.dropdown .dropdown-menu .dropdown-item:active {
+  background: var(--n-gradient-primary);
+  color: #fff;
+}
+
 
 /* Newsletter / CTA section */
 .cta-section {
@@ -939,6 +973,7 @@ a {
 
 .cta-section h2, .cta-section p { color: #fff; position: relative; z-index: 1; }
 .cta-section p { color: rgba(255,255,255,0.7); }
+
 
 /* ===== Temukan Outlet Kami ===== */
 .section-head { max-width: 640px; margin: 0 auto 2rem; }
@@ -1048,7 +1083,7 @@ a {
   color: #d97706;
   text-decoration: none;
 }
-.btn-store-all:hover { gap: .75rem; }
+.btn-store-all:hover { gap: .75rem; color: var(--d-coffe); }
 
 /* Peta */
 .store-map {

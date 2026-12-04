@@ -199,5 +199,16 @@ if (storeCards.length) {
   });
 }
 
+// ---------- Store City Dropdown ----------
+
+const cityInput = document.getElementById('storeCity');
+const items = document.querySelectorAll('#storeCityBtn + .dropdown-menu .dropdown-item');
+items.forEach(item => item.addEventListener('click', () => {
+  document.getElementById('storeCityBtn').textContent = item.textContent;
+  items.forEach(i => i.classList.toggle('active', i === item));
+  cityInput.value = item.dataset.value;
+  cityInput.dispatchEvent(new Event('change', { bubbles: true }));
+}));
+
 });
 
