@@ -65,8 +65,8 @@
       </div>
 
       <!-- Kolom deskripsi -->
-      <div class="col-md-5 reveal">
-        <h3 class="section-title">Promo yang Sedang Berlangsung</h3>
+    <div class="col-md-5 reveal">
+        <h3 class="section-title promo-title">Promo yang Sedang Berlangsung</h3>
         <p class="section-subtitle mb-4">
           Berbagai penawaran spesial hadir untuk membuat pengalaman belanja Anda semakin menyenangkan
         </p>
@@ -115,92 +115,151 @@
 </section>
 
 <!-- MENU OVERVIEW -->
-<section class="section bg-soft">
+<section class="fav-section">
   <div class="container">
-    <div class="row section-header align-items-end">
-      <div class="col-lg-7 reveal">
-        <h2 class="section-title">Temukan Favoritmu di Sini</h2>
-        <p class="section-subtitle">
-          Jelajahi kelezatan roti hangat dan kesegaran minuman favorit yang siap menyempurnakan setiap momen berhargamu
-        </p>
+
+    <div class="text-center">
+      <div class="fav-badge-wrap">
+        <span class="fav-badge">Produk Favorit</span>
       </div>
-      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0 reveal">
-        <a href="<?= base_url('menu') ?>" class="card-link-arrow">Lihat semua menu <i class="bi bi-arrow-right"></i></a>
-      </div>
+      <h2 class="fav-title">Temukan <span class="accent">Favoritmu</span> di Sini</h2>
+      <p class="fav-desc">
+        Jelajahi koleksi roti dan pastry lezat dengan cita rasa khas Roti'O
+        yang selalu menghadirkan kebahagiaan di setiap gigitan.
+      </p>
     </div>
+
     <div class="row g-4">
-      <div class="col-md-6 col-lg-4 reveal" data-category="design">
-        <a href="<?= base_url('menu') ?>" class="portfolio-card d-block">
-          <img src="<?= base_url('assets/img/rotio.jpg') ?>" alt="rotio" />
-          <div class="portfolio-overlay">
-            <h5>Roti'O</h5>
-            <span>Roti’O menyediakan Roti dengan topping cream coffee dan butter di dalamnya</span>
+
+      <!-- Roti'O -->
+      <div class="col-md-6 col-lg-4">
+        <a href="<?= base_url('menu') ?>" class="fav-card">
+          <div class="fav-thumb">
+            <img src="<?= base_url('assets/img/rotio.jpg') ?>" alt="Roti'O">
+          </div>
+          <div class="fav-info">
+            <span class="fav-icon">🍞</span>
+            <div class="fav-info-text">
+              <h3 class="fav-info-title">Roti'O</h3>
+              <p class="fav-info-desc">Roti'O lembut dengan isian istimewa yang selalu memanjakan.</p>
+            </div>
+            <span class="fav-arrow"><i class="bi bi-arrow-right"></i></span>
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-4 reveal" data-category="design">
-        <a href="<?= base_url('menu') ?>" class="portfolio-card d-block">
-          <img src="<?= base_url('assets/img/pastry.jpg') ?>" alt="pastry" />
-          <div class="portfolio-overlay">
-            <h5>Pastry</h5>
-            <span>Nikmati varian menu Pastry-nya Roti'O yang manis dan gurih</span>
+
+      <!-- Pastry -->
+      <div class="col-md-6 col-lg-4">
+        <a href="<?= base_url('menu') ?>" class="fav-card">
+          <div class="fav-thumb">
+            <img src="<?= base_url('assets/img/pastry.jpg') ?>" alt="Pastry">
+          </div>
+          <div class="fav-info">
+            <span class="fav-icon">🥐</span>
+            <div class="fav-info-text">
+              <h3 class="fav-info-title">Pastry</h3>
+              <p class="fav-info-desc">Aneka pastry berkualitas dengan rasa yang istimewa.</p>
+            </div>
+            <span class="fav-arrow"><i class="bi bi-arrow-right"></i></span>
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-4 reveal" data-category="design">
-        <a href="<?= base_url('menu') ?>" class="portfolio-card d-block">
-          <img src="<?= base_url('assets/img/minuman.jpg') ?>" alt="minuman" />
-          <div class="portfolio-overlay">
-            <h5>Coffee</h5>
-            <span>Nikmati varian menu Minuman-nya Roti'O yang lezat dan menyegarkan</span>
+
+      <!-- Coffee -->
+      <div class="col-md-6 col-lg-4">
+        <a href="<?= base_url('menu') ?>" class="fav-card">
+          <div class="fav-thumb">
+            <img src="<?= base_url('assets/img/minuman.jpg') ?>" alt="Coffee">
+          </div>
+          <div class="fav-info">
+            <span class="fav-icon"><i class="bi bi-cup-hot"></i></span>
+            <div class="fav-info-text">
+              <h3 class="fav-info-title">Coffee</h3>
+              <p class="fav-info-desc">Kopi berkualitas untuk menemani hari Anda.</p>
+            </div>
+            <span class="fav-arrow"><i class="bi bi-arrow-right"></i></span>
           </div>
         </a>
       </div>
+
     </div>
   </div>
 </section>
 
 <!-- KEGIATAN KAMI -->
-<section class="section">
+<section class="care-section">
   <div class="container">
-    <div class="row section-header justify-content-center text-center">
-      <div class="col-lg-7 reveal">
-        <h2 class="section-title">Wujud Nyata Kepedulian untuk Sesama</h2>
-        <span>Kami percaya bahwa setiap langkah kecil penuh kepedulian mampu memberikan dampak besar.
-          Kegiatan ini diselenggarakan sebagai wadah untuk menyebarkan kebaikan dan mempererat tali persaudaraan</span>
+
+    <div class="text-center">
+      <div class="care-badge-wrap">
+        <span class="care-badge">Kepedulian Kami</span>
       </div>
+      <h2 class="care-title">
+        Wujud Nyata Kepedulian untuk<br>
+        <span class="accent">Sesama</span>
+      </h2>
+      <p class="care-desc">
+        Kami percaya bahwa setiap langkah kecil penuh kepedulian mampu memberikan dampak besar.
+        Kegiatan ini diselenggarakan sebagai wujud nyata memberikan kebahagiaan dan mempererat tali persaudaraan.
+      </p>
     </div>
+
     <div class="row g-4">
-      <div class="col-md-6 col-lg-4 reveal">
-        <a href="<?= base_url('berita') ?>" class="portfolio-card portfolio-portrait d-block">
-          <img src="<?= base_url('assets/img/sekolah.png') ?>" alt="Kegiatan Roti'O Berbagi dengan Anak Bangsa" />
-          <div class="portfolio-overlay">
-            <h6>Roti'O Berbagi dengan Anak Bangsa</h6>
-            <span>Spesial dalam rangka Hari Anak,
-              Roti’O hadir menyebar kebahagiaan dengan membagikan roti gratis untuk anak-anak sekolah!</span>
+
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-4">
+        <a href="<?= base_url('berita') ?>" class="care-card">
+          <div class="care-thumb">
+            <img src="<?= base_url('assets/img/sekolah.png') ?>" alt="Berbagi Kebahagiaan untuk Anak Sekolah">
+            <span class="care-date"><i class="bi bi-calendar3"></i> 12 Apr 2024</span>
+          </div>
+          <div class="care-body">
+            <div class="care-head">
+              <span class="care-icon"><i class="bi bi-people-fill"></i></span>
+              <h3 class="care-card-title">Berbagi Kebahagiaan<br>untuk Anak Sekolah</h3>
+            </div>
+            <p class="care-text">Roti'O berbagi kebahagiaan dengan anak-anak sekolah melalui kegiatan sosial yang penuh makna.</p>
+            <span class="care-more">Selengkapnya <i class="bi bi-arrow-right"></i></span>
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-4 reveal">
-        <a href="<?= base_url('berita') ?>" class="portfolio-card portfolio-portrait d-block">
-          <img src="<?= base_url('assets/img/hospital.png') ?>" alt="Apresiasi Roti'O untuk Garda Terdepan Kesehatan" />
-          <div class="portfolio-overlay">
-            <h6>Apresiasi Roti'O untuk Garda Terdepan Kesehatan</h6>
-            <span>Dalam rangka memperingati Hari Dokter Nasional,
-              Roti’O menyelenggarakan aksi kepedulian sosial berupa pembagian roti gratis kepada para dokter dan tenaga kesehatan di RS PMI Bogor</span>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-4">
+        <a href="<?= base_url('berita') ?>" class="care-card">
+          <div class="care-thumb">
+            <img src="<?= base_url('assets/img/hospital.png') ?>" alt="Aksi Peduli bersama Yayasan Kasih">
+            <span class="care-date"><i class="bi bi-calendar3"></i> 20 Jul 2024</span>
+          </div>
+          <div class="care-body">
+            <div class="care-head">
+              <span class="care-icon"><i class="bi bi-prescription2"></i></span>
+              <h3 class="care-card-title">Aksi Peduli bersama<br>Yayasan Kasih</h3>
+            </div>
+            <p class="care-text">Roti'O menyalurkan bantuan dan dukungan kepada Yayasan Kasih untuk meningkatkan kesejahteraan bersama.</p>
+            <span class="care-more">Selengkapnya <i class="bi bi-arrow-right"></i></span>
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-4 reveal">
-        <a href="<?= base_url('berita') ?>" class="portfolio-card portfolio-portrait d-block">
-          <img src="<?= base_url('assets/img/dude.png') ?>" alt="Pengalaman Belanja Eksklusif Bersama Dude Harlino di Roti'O" />
-          <div class="portfolio-overlay">
-            <h6>Pengalaman Belanja Eksklusif Bersama Dude Harlino di Roti'O</h6>
-            <span>Komitmen Roti'O dalam memberikan pelayanan terbaik diwujudkan melalui program eksklusif kehadiran figur publik Dude Harlino
-              yang menyapa dan melayani pelanggan secara langsung di outlet pilihan</span>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-4">
+        <a href="<?= base_url('berita') ?>" class="care-card">
+          <div class="care-thumb">
+            <img src="<?= base_url('assets/img/dude.png') ?>" alt="Kebersamaan dengan Pelanggan">
+            <span class="care-date"><i class="bi bi-calendar3"></i> 15 Sep 2024</span>
+          </div>
+          <div class="care-body">
+            <div class="care-head">
+              <span class="care-icon"><i class="bi bi-heart-fill"></i></span>
+              <h3 class="care-card-title">Kebersamaan dengan<br>Pelanggan</h3>
+            </div>
+            <p class="care-text">Roti'O selalu hadir lebih dekat dengan pelanggan melalui kegiatan yang penuh kehangatan.</p>
+            <span class="care-more">Selengkapnya <i class="bi bi-arrow-right"></i></span>
           </div>
         </a>
       </div>
+
     </div>
   </div>
 </section>
