@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row gy-4">
         <div class="col-lg-4 col-md-6">
-          <a class="navbar-brand-custom d-inline-block mb-3" href="index.html" style="color:#fff !important;">Roti'O Indonesia </a>
+          <a class="navbar-brand-custom d-inline-block mb-3" href="<?= base_url('/') ?>" style="color:#fff !important;">Roti'O Indonesia </a>
           <p class="text-white-50 mb-4" style="max-width:320px;">
             Nikmat di setiap gigitan, dari yang pertama hingga yang terakhir.<br>
             Kelezatan hangat, dari gigitan pertama hingga terakhir
@@ -17,13 +17,13 @@
         </div>
         <div class="col-lg-2 col-md-6 col-6">
           <h6 class="text-white">Navigasi</h6>
-          <a href="home.php">Home</a>
-          <a href="about.html">Tentang Kami</a>
-          <a href="menu.html">Menu</a>
-          <a href="news.html">Berita</a>
-          <a href="store.html">Lokasi Toko</a>
-          <a href="career.html">Karier</a>
-          <a href="contact.html">Hubungi Kami </a>
+          <a href="<?= base_url('/') ?>">Home</a>
+          <a href="<?= base_url('tentang') ?>">Tentang Kami</a>
+          <a href="<?= base_url('menu') ?>">Menu</a>
+          <a href="<?= base_url('berita') ?>">Berita</a>
+          <a href="<?= base_url('toko') ?>">Lokasi Toko</a>
+          <a href="<?= base_url('karir') ?>">Karier</a>
+          <a href="<?= base_url('kontak') ?>">Hubungi Kami </a>
         </div>
 
         <!-- Contact Info -->

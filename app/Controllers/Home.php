@@ -8,4 +8,9 @@ class Home extends BaseController
     {
         return view('website/home');
     }
+
+    public function contact()
+    {
+        return view('website/contact');
+    }
 }
