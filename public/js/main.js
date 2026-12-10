@@ -210,5 +210,26 @@ items.forEach(item => item.addEventListener('click', () => {
   cityInput.dispatchEvent(new Event('change', { bubbles: true }));
 }));
 
+ // Portfolio filter (vanilla JS)
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('active', 'btn-primary');
+          b.classList.add('btn-light-custom');
+        });
+        this.classList.add('active', 'btn-primary');
+        this.classList.remove('btn-light-custom');
+
+        const filter = this.dataset.filter;
+        document.querySelectorAll('[data-category]').forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = '';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+
 });
 
+})

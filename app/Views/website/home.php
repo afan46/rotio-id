@@ -265,7 +265,7 @@
 </section>
 
 <!-- INSTAGRAM -->
-<section class="section bg-soft">
+<section class="section instagram-section">
   <div class="container">
     <div class="row section-header justify-content-center text-center">
       <div class="col-lg-7 reveal">

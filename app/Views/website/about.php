@@ -8,9 +8,9 @@
   <!-- PAGE HEADER -->
   <header class="page-header">
     <div class="container">
-      <h1 class="mb-3">About Roti'O</h1>
+      <h1 class="mb-3">Tentang Roti'O</h1>
       <div class="breadcrumb-custom">
-        <a href="<?= base_url('/') ?>">Home</a> <span>/</span> <span class="active">About</span>
+        <a href="<?= base_url('/') ?>">Home</a> <span>/</span> <span class="active">Tentang</span>
       </div>
     </div>
   </header>

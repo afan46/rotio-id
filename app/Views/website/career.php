@@ -7,9 +7,9 @@
 
   <header class="page-header">
     <div class="container">
-      <h1 class="mb-3">Simple, Transparent Pricing</h1>
+      <h1 class="mb-3">Bergabung dengan Tim Kami</h1>
       <div class="breadcrumb-custom">
-        <a href="index.html">Home</a> <span>/</span> <span class="active">Pricing</span>
+        <a href="<?= base_url('/')?>">Home</a> <span>/</span> <span class="active">Karir</span>
       </div>
     </div>
   </header>

@@ -1,49 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio — Nexora</title>
-  <meta name="description" content="Browse Nexora's case studies across fintech, SaaS, healthtech and more — real products, real results.">
-  <link rel="icon" type="image/svg+xml" href="assets/img/rotio1.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-  <link href="<?= base_url('assets/website/css/custom.css') ?>" rel="stylesheet">
-</head>
-<body>
+<?= $this->extend('website/layout/main') ?>
 
-  <nav class="navbar navbar-expand-lg navbar-nexora fixed-top">
-    <div class="container">
-      <img src="<?= base_url('assets/img/rotio1.png') ?>" alt="Logo Roti'O" class="logo-roti-o">
-      <span class="navbar-brand navbar-brand-custom">Roti'O</span>
-      <button class="navbar-toggler navbar-toggler-custom" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 mt-3 mt-lg-0">
-          <li class="nav-item"><a class="nav-link nav2 active"  href="<?= base_url('index.html') ?>">Home</a></li>
-          <li class="nav-item"><a class="nav-link nav2" href="about.html">Tentang</a></li>
-          <li class="nav-item"><a class="nav-link nav2" href="menu.html">Menu</a></li>
-          <li class="nav-item"><a class="nav-link nav2" href="news.html">Berita</a></li>
-          <li class="nav-item"><a class="nav-link nav2" href="store.html">Toko</a></li>
-          <li class="nav-item"><a class="nav-link nav2" href="career.html">Karir</a></li>
-          <li class="nav-item"><a class="nav-link nav2" href="contact.html">Kontak</a></li>
-          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
-            <a href="contact.html" class="btn btn-primary btn-sm-custom w-100">Get Started</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<?= $this->section('title') ?>Hai Roti'O Lovers<?= $this->endSection() ?>
+
+<?= $this->section('content') ?>
+
 
   <header class="page-header">
     <div class="container">
-      <h1 class="mb-3">Our Portfolio</h1>
+      <h1 class="mb-3">Berita dan Informasi</h1>
       <div class="breadcrumb-custom">
-        <a href="index.html">Home</a> <span>/</span> <span class="active">Portfolio</span>
+        <a href="<?= base_url('/')?>">Home</a> <span>/</span> <span class="active">Portfolio</span>
       </div>
     </div>
   </header>
@@ -173,84 +139,5 @@
     </div>
   </section>
 
-    <!-- FOOTER -->
-    <footer class="footer-nexora">
-    <div class="container">
-      <div class="row gy-4">
-        <div class="col-lg-4 col-md-6">
-          <a class="navbar-brand-custom d-inline-block mb-3" href="index.html" style="color:#fff !important;">Roti'O Indonesia<span style="color:var(--n-primary)">.</span></a>
-          <p class="text-white-50 mb-4" style="max-width:320px;">
-            Nikmat di setiap gigitan, dari yang pertama hingga yang terakhir.<br>
-            Kelezatan hangat, dari gigitan pertama hingga terakhir
-          </p>
-          <div class="d-flex gap-2">
-            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
-            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
-            <a href="#" class="social-icon"><i class="bi bi-dribbble"></i></a>                                      
-            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>                         
-          </div>
-        </div>
-        <div class="col-lg-2 col-md-6 col-6">
-          <h6>Company</h6>
-          <a href="about.html"> Tentang Kami</a>
-          <a href="menu.html">Menu</a>
-          <a href="news.html">Berita</a>
-          <a href="store.html">Lokasi Toko</a>
-          <a href="career.html">Karier</a>
-          <a href="contact.html">Hubungi Kami </a>
-        </div>
-        <div class="col-lg-2 col-md-6 col-6">
-          <h6>Services</h6>
-          <a href="service-details.html">Product Strategy</a>
-          <a href="service-details.html">UI/UX Design</a>
-          <a href="service-details.html">Web Development</a>
-          <a href="service-details.html">Cloud &amp; DevOps</a>
-          <a href="service-details.html">Growth Marketing</a>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <h6>Ada Keluhan? Ceritakan ke kami</h6>
-          <p class="text-white-50 mb-3">Setiap masukan membantu kami jadi lebih baik. Tim kami akan membalas secepatnya ya</p>
-          <form class="d-flex gap-2 needs-validation" novalidate>
-            <input type="email" class="form-control" placeholder="Kirim masukan" required style="color:#fff;">
-            <button class="btn btn-primary flex-shrink-0" type="submit"><i class="bi bi-send"></i></button>
-          </form>
-        </div>
-      </div>
-      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
-        <p class="mb-0" style="display: flex;">&copy; 2026 Roti'O Indonesia.Hak Cipta Dilindungi </p>
-        <div class="d-flex gap-4">
-          <a href="#" class="mb-0">Kebijakan Privasi</a>
-          <a href="#" class="mb-0">Syarat & Ketentuan</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js"></script>
-  <script>
-    // Portfolio filter (vanilla JS)
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-          b.classList.remove('active', 'btn-primary');
-          b.classList.add('btn-light-custom');
-        });
-        this.classList.add('active', 'btn-primary');
-        this.classList.remove('btn-light-custom');
-
-        const filter = this.dataset.filter;
-        document.querySelectorAll('[data-category]').forEach(item => {
-          if (filter === 'all' || item.dataset.category === filter) {
-            item.style.display = '';
-          } else {
-            item.style.display = 'none';
-          }
-        });
-      });
-    });
-  </script>
-</body>
-</html>
+  
+<?= $this->endSection() ?>

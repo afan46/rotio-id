@@ -7,9 +7,9 @@
 
   <header class="page-header">
     <div class="container">
-      <h1 class="mb-3">Our Menu</h1>
+      <h1 class="mb-3">Semua Menu</h1>
       <div class="breadcrumb-custom">
-        <a href="<?= base_url('menu.php') ?>">Home</a> <span>/</span> <span class="active">Menu</span>
+        <a href="<?= base_url('/')?>">Home</a> <span>/</span> <span class="active">Menu</span>
       </div>
     </div>
   </header>

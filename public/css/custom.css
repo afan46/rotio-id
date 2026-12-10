@@ -18,6 +18,17 @@
   --n-white: #FFFFFF;
   --d-coffe: #25160b;
   --d-orange: #d97706;
+  --fav-bg: #fffaf0;
+  --care-yellow: #ffb800;
+  --care-yellow-soft: #fff4d6;
+  --care-brown: #4a1c0a;
+  --care-text: #6b6b6b;
+  --fav-yellow: #ffb800;
+  --fav-brown: #4a1c0a;
+  --fav-dark: #5a2a14;
+  --fav-text: #6f6a66;
+
+  
 
   /* Gradients */
   --n-gradient-primary: linear-gradient(135deg, #F2A900 0%, #CC6F00 100%);
@@ -611,14 +622,6 @@ a { text-decoration: none; }
 /* =====================================================
     MENU OVERVIEW
    ===================================================== */
-  :root {
-    --fav-yellow: #ffb800;
-    --fav-brown: #4a1c0a;
-    --fav-dark: #5a2a14;
-    --fav-text: #6f6a66;
-    --fav-bg: #fffaf0;
-  }
-
   .fav-section {
     position: relative;
     overflow: hidden;
@@ -962,14 +965,6 @@ a { text-decoration: none; }
    KEGIATAN KAMI
    ===================================================== */
 
-
-  :root {
-    --care-yellow: #ffb800;
-    --care-yellow-soft: #fff4d6;
-    --care-brown: #4a1c0a;
-    --care-text: #6b6b6b;
-  }
-
   .care-section {
     position: relative;
     overflow: hidden;
@@ -1130,7 +1125,13 @@ a { text-decoration: none; }
     .care-body { padding: 18px 18px 22px; }
   }
 
-/* Instagram card */
+/* =====================================================
+   Ins1tagram card
+   ===================================================== */
+
+.instagram-section {
+  background: var(--fav-bg);
+}
 
 .instagram-grid {
   display: grid;
@@ -1555,7 +1556,7 @@ a {
    PAGE HEADER (sub-pages)
    ===================================================== */
 .page-header {
-  background: var(--n-gradient-dark);
+  background: var( --fav-bg);
   padding: 8rem 0 4rem;
   position: relative;
   overflow: hidden;
@@ -1566,19 +1567,19 @@ a {
   background: radial-gradient(circle, rgba(242, 169, 0, 0.25), transparent 70%);
 }
 
-.page-header h1 { color: #fff; }
+.page-header h1 { color: var(--d-coffe); }
 
 .breadcrumb-custom {
   display: inline-flex;
   gap: 0.5rem;
   font-size: 0.9rem;
-  color: rgba(255,255,255,0.6);
+  color: var(--d-coffe);
   font-weight: 500;
 }
 
-.breadcrumb-custom a { color: rgba(255,255,255,0.6); }
-.breadcrumb-custom a:hover { color: #fff; }
-.breadcrumb-custom .active { color: var(--n-primary); }
+.breadcrumb-custom a { color: var(--d-coffe) }
+.breadcrumb-custom a:hover { color: var(--d-orange); }
+.breadcrumb-custom .active { color: var(--d-coffe); }
 
 /* =====================================================
    SCROLL REVEAL (lightweight)
