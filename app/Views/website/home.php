@@ -135,7 +135,7 @@
       <div class="col-md-6 col-lg-4">
         <a href="<?= base_url('menu') ?>" class="fav-card">
           <div class="fav-thumb">
-            <img src="<?= base_url('assets/img/rotio.jpg') ?>" alt="Roti'O">
+            <img src="<?= base_url('assets/img/menurotio.png') ?>" alt="Roti'O">
           </div>
           <div class="fav-info">
             <span class="fav-icon">🍞</span>
@@ -152,7 +152,7 @@
       <div class="col-md-6 col-lg-4">
         <a href="<?= base_url('menu') ?>" class="fav-card">
           <div class="fav-thumb">
-            <img src="<?= base_url('assets/img/pastry.jpg') ?>" alt="Pastry">
+            <img src="<?= base_url('assets/img/menupastry.png') ?>" alt="Pastry">
           </div>
           <div class="fav-info">
             <span class="fav-icon">🥐</span>
@@ -169,7 +169,7 @@
       <div class="col-md-6 col-lg-4">
         <a href="<?= base_url('menu') ?>" class="fav-card">
           <div class="fav-thumb">
-            <img src="<?= base_url('assets/img/minuman.jpg') ?>" alt="Coffee">
+            <img src="<?= base_url('assets/img/menuminuman.png') ?>" alt="Coffee">
           </div>
           <div class="fav-info">
             <span class="fav-icon"><i class="bi bi-cup-hot"></i></span>
