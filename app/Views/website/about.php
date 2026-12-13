@@ -25,7 +25,7 @@
         <div class="col-lg-6 reveal">
           <span class="eyebrow">Our story</span>
           <h2 class="section-title">Lebih dari Sekadar Roti, Ini tentang Aroma yang Selalu Dirindukan</h2>
-          <p class="section-subtitle mb-3">Sejak pertama kali membuka gerai pada tahun 2012 di bawah naungan PT Sebastian Citra Indonesia, Roti'O hadir membawa kehangatan lewat coffee bun ikonik yang selalu dipanggang segar (fresh from the oven). Dari sudut stasiun kereta, bandara, hingga pusat perbelanjaan, aroma kopi dan mentega kami telah menjadi teman perjalanan jutaan pelanggan di seluruh Indonesia.</p>
+          <p class="section-subtitle mb-3">Sejak pertama kali membuka gerai pada tahun 2012 di bawah naungan PT Sebastian Citra Indonesia, Roti'O hadir membawa kehangatan lewat coffee bun ikonik yang selalu dipanggang segar (fresh from the oven). Dari sudut stasiun kereta,rumah sakit, bandara, hingga pusat perbelanjaan, aroma kopi dan mentega kami telah menjadi teman perjalanan jutaan pelanggan di seluruh Indonesia.</p>
           <div class="row g-3">
             <div class="col-6">
               <div class="d-flex align-items-center gap-3">
@@ -38,8 +38,8 @@
             </div>
             <div class="col-6">
               <div class="d-flex align-items-center gap-3">
-                <div class="icon-box icon-box-success"><i class="bi bi-globe"></i></div>
-                <div><strong class="text-navy d-block">Remote-first</strong><small class="text-slate">Across 9 timezones</small></div>
+                <div class="icon-box icon-box-success"><i class="bi bi-geo-alt"></i></div>
+                <div><strong class="text-navy d-block">900+ Outlets</strong><small class="text-slate">Across Indonesia</small></div>
               </div>
             </div>
           </div>
@@ -49,7 +49,7 @@
   </section>
 
   <!-- MISSION / VALUES -->
-  <section class="section bg-soft">
+  <!-- <section class="section bg-soft">
     <div class="container">
       <div class="row section-header justify-content-center text-center">
         <div class="col-lg-7 reveal">
@@ -88,7 +88,59 @@
         </div>
       </div>
     </div>
+  </section> -->
+
+  <!-- VISI DAN MISI -->
+   <section class="section vision-section">
+    <div class="container">
+      <div class="row section-header justify-content-center text-center">
+        <div class="col-lg-7 reveal">
+          <span class="eyebrow">How we work</span>
+          <h2 class="section-title">Visi dan Misi Kami</h2>
+          <p class="section-subtitle mx-auto fw-semibold">Menghadirkan roti dengan cita rasa khas ke seluruh pelosok dunia dan berbagi kenangan manis di setiap gigitannya.</p>
+        </div>
+      </div>
+      <div class="row g-4 text-center">
+        <div class="col-md-6 col-lg reveal">
+          <div class="process-step">
+            <span class="process-number">01</span>
+            <h3 class="card-title">Rasa Otentik</h3>
+            <p>Rasa asli dan otentik dengan bahan-bahan berkualitas tinggi untuk kepuasan pelanggan yang maksimal.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg reveal">
+          <div class="process-step">
+            <span class="process-number">02</span>
+            <h3 class="card-title">Optimal Melayani</h3>
+            <p>Optimal dalam pelayanan yang hangat dan ramah kepada seluruh pelanggan Roti'O.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg reveal">
+          <div class="process-step">
+            <span class="process-number">03</span>
+            <h3 class="card-title">Turut Jaga Alam</h3>
+            <p>Turut menjunjung tinggi kelestarian lingkungan di bumi ini, dengan menjalankan bisnis secara etis dan bertanggung jawab. </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg reveal">
+          <div class="process-step">
+            <span class="process-number">04</span>
+            <h3 class="card-title">Ikut Sejahterahkan</h3>
+            <p>Ikut meningkatkan kesejahteraan karyawan dengan menciptakan lingkungan kerja yang baik, aman, dan senantiasa berkembang.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg reveal">
+          <div class="process-step">
+            <span class="process-number">05</span>
+            <h3 class="card-title">Observasi Pasar</h3>
+            <p>Observasi berkelanjutan dan beradaptasi sesuai kebutuhan pasar untuk memastikan daya saing produk.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
+
+
 
   <!-- TEAM -->
   <section class="section">
