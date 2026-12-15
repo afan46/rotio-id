@@ -29,7 +29,7 @@
           <div class="row g-3">
             <div class="col-6">
               <div class="d-flex align-items-center gap-3">
-                <div class="icon-box icon-box-primary"><i class="bi bi-calendar-check"></i></div>
+                <div class="icon-box"><i class="bi bi-calendar-check"></i></div>
                 <div>
                   <strong class="text-navy d-block">Since <?= FOUNDED_YEAR ?></strong>
                   <small class="text-slate"><?= date('Y') - FOUNDED_YEAR ?> years operating</small>
@@ -38,7 +38,7 @@
             </div>
             <div class="col-6">
               <div class="d-flex align-items-center gap-3">
-                <div class="icon-box icon-box-success"><i class="bi bi-geo-alt"></i></div>
+                <div class="icon-box"><i class="bi bi-geo-alt"></i></div>
                 <div><strong class="text-navy d-block">900+ Outlets</strong><small class="text-slate">Across Indonesia</small></div>
               </div>
             </div>

@@ -21,7 +21,7 @@
         <img src="<?= base_url('assets/img/pastry1.jpg') ?>" class="d-block w-100" alt="Pastry" />
         <div class="hero-caption">
           <span class="hero-tag">Delicious Pastries</span>
-          <h2>Pastry</h2>
+          <h2>Flaky, Buttery, Unforgettable</h2>
           <p>Pastry lezat yang membuat Anda merasa puas hingga tetap.</p>
           <a href="<?= base_url('menu') ?>" class="btn btn-primary hero-btn">Lihat Menu</a>
         </div>
@@ -138,7 +138,7 @@
             <img src="<?= base_url('assets/img/menurotio.png') ?>" alt="Roti'O">
           </div>
           <div class="fav-info">
-            <span class="fav-icon">🍞</span>
+            <span class="fav-icon"><i class="bi bi-cake"></i></span>
             <div class="fav-info-text">
               <h3 class="fav-info-title">Roti'O</h3>
               <p class="fav-info-desc">Roti'O lembut dengan isian istimewa yang selalu memanjakan.</p>
@@ -155,7 +155,7 @@
             <img src="<?= base_url('assets/img/menupastry.png') ?>" alt="Pastry">
           </div>
           <div class="fav-info">
-            <span class="fav-icon">🥐</span>
+            <span class="fav-icon"><i class="bi bi-cake2"></i></span>
             <div class="fav-info-text">
               <h3 class="fav-info-title">Pastry</h3>
               <p class="fav-info-desc">Aneka pastry berkualitas dengan rasa yang istimewa.</p>
