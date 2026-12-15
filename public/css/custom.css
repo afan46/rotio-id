@@ -5,10 +5,6 @@
 
 :root {
   /* Color system */
-  --n-primary: #155EEF;
-  --n-primary-dark: #0E3FB0;
-  --n-secondary: #6941C6;
-  --n-navy: #0B1437;
   --n-success: #12B76A;
   --n-slate: #667085;
   --n-slate-light: #98A2B3;
@@ -29,7 +25,6 @@
   --fav-text: #6f6a66;
 
   
-
   /* Gradients */
   --n-gradient-primary: linear-gradient(135deg, #F2A900 0%, #CC6F00 100%);
   --n-gradient-soft: linear-gradient(135deg, #EEF2FF 0%, #F4F0FF 100%);
@@ -1158,7 +1153,207 @@ a { text-decoration: none; }
 }
 
 
+  /* =====================================================
+  TIMELINE
+   ===================================================== */
+ .rotio-tl {
+  --bg: #fbf6ec;
+  --brown-dark: #5a3320;
+  --brown: #8a4a22;
+  --text: #3d2a1f;
+  --orange: #c4651f;
+  --ring: #b9722f;
+  --node-fill: #fbe8cf;
+  --line: #9a5a2a;
+  --node: 40px;
+  
+  display: block;
+  width: 100%;
+  background: var(--fav-bg);
+  color: var(--text);
+  font-family: var(--n-font-display);
+  padding: 56px 24px;
+  box-sizing: border-box;
+  container-type: inline-size;
+}
 
+.rotio-tl *,
+.rotio-tl *::before,
+.rotio-tl *::after { box-sizing: border-box; }
+
+.rotio-tl > * { max-width: 1280px; margin-left: auto; margin-right: auto; }
+
+/* ---------- Judul ---------- */
+.rotio-tl .heading { display: block; text-align: center; margin-bottom: 48px; }
+.rotio-tl .heading h1 {
+  margin: 0;
+  font-family: var(--n-font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  letter-spacing: 0.01em;
+  color: var(--brown-dark);
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+.rotio-tl .heading p {
+  margin: 10px 0 0;
+  font-family: var(--n-font-display);
+  font-weight: 500;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  letter-spacing: 0.04em;
+  color: var(--brown);
+  text-transform: uppercase;
+}
+
+/* ---------- Timeline (horizontal) ---------- */
+.rotio-tl .timeline {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: minmax(220px, auto) var(--node) minmax(220px, auto);
+}
+
+/* garis utama = elemen grid di baris tengah, selalu sejajar dengan titik */
+.rotio-tl .timeline::before {
+  content: "";
+  grid-row: 2;
+  grid-column: 1 / -1;
+  align-self: center;
+  height: 4px;
+  background: var(--line);
+  border-radius: 2px;
+}
+
+/* item "melebur" agar anak-anaknya ikut grid timeline */
+.rotio-tl .item { display: contents; }
+.rotio-tl .item:nth-child(1) > * { grid-column: 1; }
+.rotio-tl .item:nth-child(2) > * { grid-column: 2; }
+.rotio-tl .item:nth-child(3) > * { grid-column: 3; }
+.rotio-tl .item:nth-child(4) > * { grid-column: 4; }
+
+.rotio-tl .node {
+  grid-row: 2;
+  position: relative;
+  z-index: 1;
+  width: var(--node);
+  height: var(--node);
+  border-radius: 50%;
+  background: var(--node-fill);
+  border: 4px solid var(--ring);
+  display: grid;
+  place-items: center;
+}
+.rotio-tl .node::after {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.rotio-tl .content {
+  display: grid;
+  grid-template-columns: var(--node) minmax(0, 1fr);
+  column-gap: 12px;
+  padding-right: 16px;
+}
+.rotio-tl .item.up .content   { grid-row: 1; }
+.rotio-tl .item.down .content { grid-row: 3; }
+
+.rotio-tl .numcol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.rotio-tl .num {
+  font-family: var(--n-font-display);
+  font-weight: 800;
+  font-size: 3.6rem;
+  line-height: 1;
+  color: var(--brown-dark);
+}
+.rotio-tl .stem {
+  width: 4px;
+  background: var(--line);
+  border-radius: 2px;
+}
+/* atas: nomor, lalu garis turun sampai ke titik */
+.rotio-tl .item.up .stem { flex: 1; margin-top: 8px; }
+/* bawah: garis dari titik, lalu nomor */
+.rotio-tl .item.down .numcol { flex-direction: column-reverse; justify-content: flex-end; }
+.rotio-tl .item.down .stem   { height: 36px; margin-bottom: 8px; }
+.rotio-tl .item.down .text   { padding-top: 40px; }
+
+.rotio-tl .text h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--brown);
+}
+.rotio-tl .text p {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+/* ---------- Kotak sempit / HP: timeline vertikal ---------- */
+@container (max-width: 820px) {
+  .rotio-tl .timeline { display: block; position: relative; }
+
+  .rotio-tl .timeline::before {
+    position: absolute;
+    left: 18px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    height: auto;
+  }
+
+  .rotio-tl .item,
+  .rotio-tl .item.up,
+  .rotio-tl .item.down {
+    display: grid;
+    grid-template-columns: var(--node) minmax(0, 1fr);
+    column-gap: 20px;
+    padding-bottom: 32px;
+  }
+  .rotio-tl .item:last-child { padding-bottom: 0; }
+
+  .rotio-tl .item > *,
+  .rotio-tl .item:nth-child(n) > * { grid-row: 1; }
+  .rotio-tl .item > .node,
+  .rotio-tl .item:nth-child(n) > .node { grid-column: 1; }
+  .rotio-tl .item > .content,
+  .rotio-tl .item:nth-child(n) > .content { grid-column: 2; display: block; padding-right: 0; }
+
+  .rotio-tl .node {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--brown-dark);
+  }
+  .rotio-tl .node::after {
+    content: attr(data-n);
+    width: auto;
+    height: auto;
+    background: none;
+  }
+
+  .rotio-tl .numcol { display: none; }
+  .rotio-tl .item.down .text { padding-top: 0; }
+  .rotio-tl .text { padding-top: 4px; }
+}
+
+
+  
 /* =====================================================
    Ins1tagram card
    ===================================================== */

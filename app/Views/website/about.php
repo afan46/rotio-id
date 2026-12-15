@@ -140,69 +140,70 @@
     </div>
   </section>
 
-
-
-  <!-- TEAM -->
-  <section class="section">
+  <!-- TIMELINE -->
+  <!-- <section class="section">
     <div class="container">
       <div class="row section-header justify-content-center text-center">
         <div class="col-lg-7 reveal">
           <span class="eyebrow">Leadership</span>
           <h2 class="section-title">Meet the people steering the ship</h2>
         </div>
-      </div>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-3 reveal">
-          <div class="card-premium text-center">
-            <img src="https://i.pravatar.cc/160?img=8" class="rounded-circle mb-3" style="width:96px;height:96px;object-fit:cover;" alt="Daniel Hwang, CEO">
-            <h3 class="card-title">Daniel Hwang</h3>
-            <p class="text-primary-custom fw-semibold mb-2">CEO &amp; Co-Founder</p>
-            <p class="small">Formerly led product at two YC-backed startups before founding Nexora.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3 reveal">
-          <div class="card-premium text-center">
-            <img src="https://i.pravatar.cc/160?img=47" class="rounded-circle mb-3" style="width:96px;height:96px;object-fit:cover;" alt="Priya Nair, Head of Design">
-            <h3 class="card-title">Priya Nair</h3>
-            <p class="text-primary-custom fw-semibold mb-2">Head of Design</p>
-            <p class="small">Leads the design system practice and a team of 14 product designers.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3 reveal">
-          <div class="card-premium text-center">
-            <img src="https://i.pravatar.cc/160?img=52" class="rounded-circle mb-3" style="width:96px;height:96px;object-fit:cover;" alt="Marcus Lee, Head of Engineering">
-            <h3 class="card-title">Marcus Lee</h3>
-            <p class="text-primary-custom fw-semibold mb-2">Head of Engineering</p>
-            <p class="small">Oversees architecture and DevOps across all active client builds.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3 reveal">
-          <div class="card-premium text-center">
-            <img src="https://i.pravatar.cc/160?img=25" class="rounded-circle mb-3" style="width:96px;height:96px;object-fit:cover;" alt="Anna Kowalski, Client Success Lead">
-            <h3 class="card-title">Anna Kowalski</h3>
-            <p class="text-primary-custom fw-semibold mb-2">Client Success Lead</p>
-            <p class="small">Your main point of contact — keeps every engagement on track.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      </div> -->
+<section class="rotio-tl">
+    <header class="heading">
+      <h1>Perjalanan Kami</h1>
+      <p>Timeline Roti’O</p>
+    </header>
 
-  <!-- CTA -->
-  <section class="section pt-0">
-    <div class="container">
-      <div class="cta-section reveal">
-        <div class="row align-items-center">
-          <div class="col-lg-8">
-            <h2 class="mb-2">Want to work with us?</h2>
-            <p class="mb-0 fs-5">We're currently accepting 3 new partners for Q3 2026.</p>
-          </div>
-          <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-            <a href="contact.html" class="btn btn-primary btn-lg-custom">Get in Touch <i class="bi bi-arrow-right ms-1"></i></a>
+    <ol class="timeline">
+      <!-- 1 -->
+      <li class="item down">
+        <span class="node" data-n="1" aria-hidden="true"></span>
+        <div class="content">
+          <div class="numcol"><span class="num">1</span><span class="stem"></span></div>
+          <div class="text">
+            <h2>2012 — Awal Mula Aroma Khas</h2>
+            <p>Gerai pertama Roti’O resmi dibuka dan langsung mencuri perhatian lewat kelezatan coffee bun hangat yang ikonik.</p>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </li>
+
+      <!-- 2 -->
+      <li class="item up">
+        <span class="node" data-n="2" aria-hidden="true"></span>
+        <div class="content">
+          <div class="numcol"><span class="num">2</span><span class="stem"></span></div>
+          <div class="text">
+            <h2>2015–2018 — Ekspansi Titik Strategis</h2>
+            <p>Memperluas jangkauan secara agresif ke berbagai pusat mobilitas utama—mulai dari stasiun KRL, bandara, hingga rest area di Pulau Jawa dan Sumatra.</p>
+          </div>
+        </div>
+      </li>
+
+      <!-- 3 -->
+      <li class="item down">
+        <span class="node" data-n="3" aria-hidden="true"></span>
+        <div class="content">
+          <div class="numcol"><span class="num">3</span><span class="stem"></span></div>
+          <div class="text">
+            <h2>2020–2023 — Transformasi Digital &amp; Inovasi Menu</h2>
+            <p>Hadir lebih dekat lewat peluncuran aplikasi pemesanan online dan layanan pesan antar, dibarengi beragam varian minuman kopi serta pastry pendamping.</p>
+          </div>
+        </div>
+      </li>
+
+      <!-- 4 -->
+      <li class="item up">
+        <span class="node" data-n="4" aria-hidden="true"></span>
+        <div class="content">
+          <div class="numcol"><span class="num">4</span><span class="stem"></span></div>
+          <div class="text">
+            <h2>2024–Sekarang — Menjangkau Nusantara &amp; Pasar Global</h2>
+            <p>Mengoperasikan lebih dari 700+ outlet di 110+ kota di Indonesia dan terus bersiap membawa cita rasa lokal ke panggung internasional.</p>
+          </div>
+        </div>
+      </li>
+    </ol>  
+</section>
   
 <?= $this->endSection() ?>
