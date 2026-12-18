@@ -1,6 +1,6 @@
 <?= $this->extend('website/layout/main') ?>
 
-<?= $this->section('title') ?>Hai Roti'O Lovers<?= $this->endSection() ?>
+<?= $this->section('title') ?>Tentang Kami<?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
 
@@ -30,16 +30,19 @@
             <div class="col-6">
               <div class="d-flex align-items-center gap-3">
                 <div class="icon-box"><i class="bi bi-calendar-check"></i></div>
-                <div>
-                  <strong class="text-navy d-block">Since <?= FOUNDED_YEAR ?></strong>
+                <div class="text-information">
+                  <strong class="text d-block">Since <?= FOUNDED_YEAR ?></strong>
                   <small class="text-slate"><?= date('Y') - FOUNDED_YEAR ?> years operating</small>
-              </div>
+                </div>
               </div>
             </div>
             <div class="col-6">
               <div class="d-flex align-items-center gap-3">
                 <div class="icon-box"><i class="bi bi-geo-alt"></i></div>
-                <div><strong class="text-navy d-block">900+ Outlets</strong><small class="text-slate">Across Indonesia</small></div>
+                <div class="text-information">
+                  <strong class="text d-block">900+ Outlets</strong>
+                  <small class="text-slate">Across Indonesia</small>
+                </div>
               </div>
             </div>
           </div>
@@ -91,7 +94,7 @@
   </section> -->
 
   <!-- VISI DAN MISI -->
-   <section class="section vision-section">
+   <section class="section vision-section bg-soft">
     <div class="container">
       <div class="row section-header justify-content-center text-center">
         <div class="col-lg-7 reveal">
@@ -141,18 +144,11 @@
   </section>
 
   <!-- TIMELINE -->
-  <!-- <section class="section">
-    <div class="container">
-      <div class="row section-header justify-content-center text-center">
-        <div class="col-lg-7 reveal">
-          <span class="eyebrow">Leadership</span>
-          <h2 class="section-title">Meet the people steering the ship</h2>
-        </div>
-      </div> -->
 <section class="rotio-tl">
     <header class="heading">
-      <h1>Perjalanan Kami</h1>
-      <p>Timeline Roti’O</p>
+      <span class="eyebrow">Timeline</span>
+      <h2 class="section-title">Perjalanan Kami</h2>
+      <p class="section-subtitle mx-auto">Sejak 2012, Roti'O menghadirkan kelezatan roti kopi otentik yang selalu segar di berbagai titik strategis Indonesia.</p>
     </header>
 
     <ol class="timeline">

@@ -54,10 +54,10 @@
         </div>
       </div>
       <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
-        <p class="mb-0" style="display: flex;">&copy; 2026 Roti'O Indonesia.Hak Cipta Dilindungi </p>
+        <p class="mb-0 hak-cipta" style="display: flex;">&copy; 2026 Roti'O Indonesia. Hak Cipta Dilindungi </p>
         <div class="d-flex gap-4">
-          <a href="#" class="mb-0">Kebijakan Privasi</a>
-          <a href="#" class="mb-0">Syarat & Ketentuan</a>
+          <a href="#" class="mb-0 footer-link">Kebijakan Privasi</a>
+          <a href="#" class="mb-0 footer-link">Syarat & Ketentuan</a>
         </div>
       </div>
     </div>

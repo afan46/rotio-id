@@ -1,6 +1,6 @@
 <?= $this->extend('website/layout/main') ?>
 
-<?= $this->section('title') ?>Hai Roti'O Lovers<?= $this->endSection() ?>
+<?= $this->section('title') ?>Informasi Karir<?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
 

@@ -73,15 +73,15 @@
         <ul class="list-check mb-4">
           <li>
             <i class="bi bi-check"></i>
-            <div><strong class="text-navy">Halal</strong> — Bersertifikat Halal Indonesia.</div>
+            <div><strong class="text-promo">Halal</strong> — Bersertifikat Halal Indonesia.</div>
           </li>
           <li>
             <i class="bi bi-check"></i>
-            <div><strong class="text-navy">Price</strong> — Harga mengikuti masing-masing outlet.</div>
+            <div><strong class="text-promo">Price</strong> — Harga mengikuti masing-masing outlet.</div>
           </li>
           <li>
             <i class="bi bi-check"></i>
-            <div><strong class="text-navy">Applicable</strong> — Berlaku di semua outlet kecuali Bandara &amp; Rest Area.</div>
+            <div><strong class="text-promo">Applicable</strong> — Berlaku di semua outlet kecuali Bandara &amp; Rest Area.</div>
           </li>
         </ul>
       </div>
@@ -115,7 +115,7 @@
 </section>
 
 <!-- MENU OVERVIEW -->
-<section class="fav-section">
+<section class="fav-section bg-soft">
   <div class="container">
 
     <div class="text-center">
@@ -265,7 +265,7 @@
 </section>
 
 <!-- INSTAGRAM -->
-<section class="section instagram-section">
+<section class="section bg-soft">
   <div class="container">
     <div class="row section-header justify-content-center text-center">
       <div class="col-lg-7 reveal">

@@ -48,11 +48,6 @@
   --n-radius-lg: 20px;
   --n-radius-pill: 100px;
 
-  /* Shadows */
-  /* --n-shadow-sm: 0 2px 8px rgba(11, 20, 55, 0.06);
-  --n-shadow-md: 0 8px 24px rgba(11, 20, 55, 0.08);
-  --n-shadow-lg: 0 20px 48px rgba(11, 20, 55, 0.12);
-  --n-shadow-primary: 0 12px 28px rgba(21, 94, 239, 0.25); */
 
   /* Bootstrap overrides */
   --bs-primary: #155EEF;
@@ -614,6 +609,23 @@ a { text-decoration: none; }
   color: var(--n-slate);
   font-weight: 500;
 }
+
+.promo-title {
+  white-space: nowrap;
+  font-size: clamp(22px, 2.6vw, 34px);
+}
+
+
+
+/* di HP boleh turun baris lagi supaya tidak terpotong */
+@media (max-width: 767.98px) {
+  .promo-title {
+    white-space: normal;
+  }
+}
+
+
+
 /* =====================================================
     MENU OVERVIEW
    ===================================================== */
@@ -621,7 +633,6 @@ a { text-decoration: none; }
     position: relative;
     overflow: hidden;
     padding: 56px 0 72px;
-    background: var(--fav-bg);
   }
 
   .fav-section::before { width: 360px; height: 360px; left: -180px; top: -200px; }
@@ -1127,7 +1138,6 @@ a { text-decoration: none; }
     position: relative;
     overflow: hidden;
     padding: 56px 0 72px;
-    background: var(--fav-bg);
   }
 
   .vision-section .card-title {
@@ -1147,11 +1157,17 @@ a { text-decoration: none; }
    ===================================================== */
 .icon-box{
   background: var(--n-bg-alt);
+
 }
 .icon-box i{
   color: var(--d-coffe);
+
 }
 
+.text-information strong,
+.text-information small {
+  color: var(--d-coffe);
+}
 
   /* =====================================================
   TIMELINE
@@ -1169,7 +1185,7 @@ a { text-decoration: none; }
   
   display: block;
   width: 100%;
-  background: var(--fav-bg);
+  background: var(--n-white);
   color: var(--text);
   font-family: var(--n-font-display);
   padding: 56px 24px;
@@ -1195,15 +1211,7 @@ a { text-decoration: none; }
   text-transform: uppercase;
   line-height: 1.1;
 }
-.rotio-tl .heading p {
-  margin: 10px 0 0;
-  font-family: var(--n-font-display);
-  font-weight: 500;
-  font-size: clamp(1rem, 2vw, 1.5rem);
-  letter-spacing: 0.04em;
-  color: var(--brown);
-  text-transform: uppercase;
-}
+
 
 /* ---------- Timeline (horizontal) ---------- */
 .rotio-tl .timeline {
@@ -1357,10 +1365,6 @@ a { text-decoration: none; }
 /* =====================================================
    Ins1tagram card
    ===================================================== */
-
-.instagram-section {
-  background: var(--fav-bg);
-}
 
 .instagram-grid {
   display: grid;
@@ -1575,25 +1579,6 @@ a {
   margin-bottom: 0.75rem;
 }
 
-/* .section-title {
-  font-family: var(--n-font-display);
-  font-weight: 800;
-  font-size: clamp(1.75rem, 4vw, 2.5rem);
-  color: var(--d-coffe);
-} */
-
-/* Promo berlangsung */
-.promo-title {
-  white-space: nowrap;
-  font-size: clamp(22px, 2.6vw, 34px);
-}
-
-/* di HP boleh turun baris lagi supaya tidak terpotong */
-@media (max-width: 767.98px) {
-  .promo-title {
-    white-space: normal;
-  }
-}
 
 .section-sub { color: var(--n-slate); }
 
@@ -1702,6 +1687,114 @@ a {
   .store-map, .store-map iframe { min-height: 300px; }
 }
 
+
+   /* =====================================================
+   PORTFOLIO / MENU GRID 
+   ===================================================== */
+/* =====================================================
+   PORTFOLIO / MENU GRID  (tempel di bagian bawah style.css)
+   ===================================================== */
+
+/* Tombol filter */
+.filter-btn {
+  font-size: 0.85rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--n-radius-pill);
+}
+
+.filter-btn.btn-light-custom {
+  color: var(--fav-dark);
+  border: 1.5px solid var(--n-border);
+}
+
+.filter-btn.btn-light-custom:hover {
+  color: var(--d-orange);
+  border-color: var(--d-orange);
+}
+
+.filter-btn.btn-primary {
+  box-shadow: 0 4px 12px rgba(204, 111, 0, 0.25);
+}
+
+/* Kartu */
+.portfolio-card {
+  display: block;
+  height: 100%;
+  background: var(--n-white);
+  border: 1px solid var(--n-border);
+  border-radius: var(--n-radius-md);
+  overflow: hidden;               /* sudut gambar ikut membulat */
+  box-shadow: 0 2px 8px rgba(37, 22, 11, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(37, 22, 11, 0.12);
+}
+
+/* Gambar: ukuran seragam, tidak melebar keluar kolom */
+.portfolio-card img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--care-yellow-soft);
+  transition: transform 0.5s ease;
+}
+
+.portfolio-card:hover img { transform: scale(1.05); }
+
+/* Teks di bawah gambar */
+.portfolio-overlay { padding: 14px 18px 18px; }
+
+.portfolio-overlay span {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--d-orange);
+  margin-bottom: 4px;
+}
+
+.portfolio-overlay h5 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--d-coffe);
+}
+
+/* =====================================================
+   MENU FILTER BUTTONS
+   ===================================================== */
+.filter-btn {
+  --bs-btn-focus-shadow-rgb: 217, 119, 6;   
+}
+
+.filter-btn.btn-primary,
+.filter-btn.btn-primary:hover,
+.filter-btn.btn-primary:focus,
+.filter-btn.btn-primary:active,
+.filter-btn.btn-primary.active {
+  background: var(--n-gradient-primary);
+  border: none;
+  color: #fff;
+}
+
+
+.filter-btn.btn-light-custom:focus,
+.filter-btn.btn-light-custom:active {
+  background: var(--n-white);
+  color: var(--d-orange);
+  border-color: var(--d-orange);
+}
+
+
+.filter-btn:focus { box-shadow: none; outline: none; }
+.filter-btn:focus-visible {
+  outline: 2px solid var(--care-yellow);
+  outline-offset: 2px;
+}
+
 /* =====================================================
    FOOTER
    ===================================================== */
@@ -1733,8 +1826,11 @@ a {
   border-top: 1px solid rgba(255,255,255,0.08);
   margin-top: var(--n-space-xl);
   padding: var(--n-space-md) 0;
-  font-size: 0.85rem;
+  font-size: 1rem;
 }
+
+.footer-bottom .hak-cipta { color: #F2A900 }
+.footer-bottom .footer-link { color: #F2A900}
 
 
 .social-icon {
@@ -1869,6 +1965,10 @@ a {
   font-size: 0.7rem;
   flex-shrink: 0;
   margin-top: 0.1rem;
+}
+
+.list-check .text-promo {
+  color: var(--d-coffe);
 }
 
 /* Author / sidebar widgets (blog details) */
